@@ -1,0 +1,17 @@
+export const Colors = {
+  primary: '#6366f1',
+  primaryDark: '#4f46e5',
+  primaryLight: '#a5b4fc',
+  surface: '#ffffff',
+  background: '#f5f3ff',
+  text: '#111827',
+  textMuted: '#6b7280',
+  border: '#e5e7eb',
+  success: '#22c55e',
+  danger: '#ef4444',
+  dangerLight: '#fee2e2',
+  reminderBg: '#ede9fe',
+  reminderText: '#6366f1',
+  checkboxBorder: '#d1d5db',
+  overlay: 'rgba(0,0,0,0.5)',
+} as const;
